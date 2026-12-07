@@ -1,27 +1,25 @@
 # Hi, I'm Vincent 👋
 
-### Software Developer & Cybersecurity Enthusiast
+### IT Student & Developer
 
-I'm an Information Technology student at **Vaal University of Technology** with a strong interest in building useful software and understanding how to make it secure.
+I'm studying for a Diploma in Information Technology at **Vaal University of Technology**. I build web applications and database-driven systems, and I'm especially interested in backend development.
 
-I work mainly on web applications, backend functionality and database-driven systems. I enjoy taking an idea from a practical problem through to a working solution, with attention to usability, reliability and maintainability.
+Most of my practical work is with PHP, MySQL, JavaScript, HTML and CSS. I've worked on a live e-commerce website for a client and on database projects as part of my studies.
 
-Alongside development, I'm actively building my knowledge of **application security and secure software development**. My long-term goal is to become a well-rounded technology professional who can both build systems and understand how to protect them.
-
----
+I'm also learning more about application security and secure software development. I want to build systems that work well and are designed with security in mind.
 
 ## About Me
 
 - 🎓 Diploma in Information Technology student at Vaal University of Technology
-- 💻 Focused on web development, backend logic and database-driven applications
-- 🔐 Developing my knowledge of application security and secure coding
-- 🤖 Interested in artificial intelligence and intelligent technologies
-- 🛠️ Building practical projects and gaining experience through real-world development work
+- 💻 Interested in backend and web application development
+- 🔐 Learning application security and secure coding
+- 🤖 Interested in practical uses of AI
+- 🛠️ Building projects to improve my development skills
 
 ## Technologies & Tools
 
 **Languages and web**
-  
+
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
@@ -39,39 +37,30 @@ Alongside development, I'm actively building my knowledge of **application secur
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
 
----
-
 ## Selected Work
 
 ### [Ghost Clothing](https://ghostclothing.co.za)
-**E-commerce web application**
+**Client e-commerce website**
 
-Contributed to an online store with product management, customer account functionality, checkout and payment integration, and backend/database features.
+Worked on a live online store, including customer accounts, shopping and checkout features, product management and payment integration. [View the project documentation](https://github.com/tshepisorakgalakane/ghost-clothing-ecommerce).
 
 ### [Concert Management Database](https://github.com/tshepisorakgalakane/concert-management-database)
-**Database design and SQL implementation**
+**Academic database project**
 
-Academic group project. My contribution focused on the database implementation, including Oracle SQL scripts for table creation, sample data and reporting queries.
+A group project. I focused on writing and running SQL scripts for table creation, sample data and reporting queries.
 
 ### [Keystoniq Studio](https://keystoniq.com)
-**Independent web development work**
+**Independent web development**
 
-My personal development initiative through which I build websites and practical digital solutions.
+My personal web development work, where I build websites and practical digital solutions.
 
----
+## What I'm Working On
 
-## Current Focus
-
-- Building stronger backend development skills with PHP and MySQL
-- Improving database design and application architecture
-- Learning secure coding, authentication and application security
-- Exploring how AI can be applied in useful software solutions
-- Turning practical ideas into reliable, usable applications
+- Improving my PHP and MySQL skills
+- Practising database design and backend development
+- Learning secure coding and application security
+- Building and improving practical software projects
 
 ## Let's Connect
 
-I'm open to internships, collaboration, development opportunities and projects where I can contribute, learn and grow through practical experience.
-
----
-
-*Build with purpose. Learn continuously. Develop securely.*
+I'm open to internships, junior development opportunities and collaborations where I can contribute and keep learning.
