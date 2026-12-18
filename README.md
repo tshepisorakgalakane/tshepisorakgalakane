@@ -1,20 +1,39 @@
 # Hi, I'm Vincent 👋
 
-### IT Student & Developer
+### IT Student · Web Developer · Founder of Keystoniq Studio
 
-I'm studying for a Diploma in Information Technology at **Vaal University of Technology**. I build web applications and database-driven systems, and I'm especially interested in backend development.
+I'm studying for a Diploma in Information Technology at **Vaal University of Technology** and building real web applications for real businesses. I focus on backend development: PHP and MySQL systems that handle accounts, payments and day-to-day business workflows.
 
-Most of my practical work is with PHP, MySQL, JavaScript, HTML and CSS. I've worked on a live e-commerce website for a client and on database projects as part of my studies.
+I lead development on **Click Truckify**, a live transport marketplace, and I've worked on a live e-commerce store for a clothing brand. Alongside that, I'm studying application security and preparing for **CompTIA Security+**, because I want the systems I build to be secure by design, not as an afterthought.
 
-I'm also learning more about application security and secure software development. I want to build systems that work well and are designed with security in mind.
+## Selected Work
 
-## About Me
+### 🚚 [Click Truckify](https://clicktruckify.co.za)
+**Live transport marketplace · Lead developer**
 
-- 🎓 Diploma in Information Technology student at Vaal University of Technology
-- 💻 Interested in backend and web application development
-- 🔐 Learning application security and secure coding
-- 🤖 Interested in practical uses of AI
-- 🛠️ Building projects to improve my development skills
+Customers book a bakkie or truck, verified drivers send quotes, and the customer picks one and pays. I took over the live platform, learned how it worked, and led a major upgrade while real customers and drivers were using it.
+
+- Driver bidding and quote acceptance
+- Online payments (Paystack), verified on the server, plus EFT with proof of payment
+- Driver earnings, withdrawal requests and fees
+- Admin dashboard for bookings, finance and driver verification
+- Security work: two-factor sign-in, encrypted bank details, protection against double bookings
+- Automated tests for the main booking, payment and withdrawal flows
+
+### 👕 [Ghost Clothing](https://ghostclothing.co.za)
+**Client e-commerce website**
+
+Worked on a live online store for a streetwear brand, including customer accounts, checkout, product management and payment integration. [View the project documentation](https://github.com/tshepisorakgalakane/ghost-clothing-ecommerce).
+
+### 🎫 [Concert Management Database](https://github.com/tshepisorakgalakane/concert-management-database)
+**Academic database project**
+
+A group project. I wrote and ran the SQL scripts for table creation, sample data and reporting queries.
+
+### 💼 [Keystoniq Studio](https://keystoniq.com)
+**Independent web development**
+
+My studio, where I build websites and practical digital tools for small businesses.
 
 ## Technologies & Tools
 
@@ -31,36 +50,24 @@ I'm also learning more about application security and secure software developmen
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 ![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white)
 
-**Tools**
+**Integrations and tools**
 
+![Paystack](https://img.shields.io/badge/Paystack-00C3F7?style=flat-square&logo=paystack&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
-
-## Selected Work
-
-### [Ghost Clothing](https://ghostclothing.co.za)
-**Client e-commerce website**
-
-Worked on a live online store, including customer accounts, shopping and checkout features, product management and payment integration. [View the project documentation](https://github.com/tshepisorakgalakane/ghost-clothing-ecommerce).
-
-### [Concert Management Database](https://github.com/tshepisorakgalakane/concert-management-database)
-**Academic database project**
-
-A group project. I focused on writing and running SQL scripts for table creation, sample data and reporting queries.
-
-### [Keystoniq Studio](https://keystoniq.com)
-**Independent web development**
-
-My personal web development work, where I build websites and practical digital solutions.
+![cPanel](https://img.shields.io/badge/cPanel-FF6C2C?style=flat-square&logo=cpanel&logoColor=white)
 
 ## What I'm Working On
 
-- Improving my PHP and MySQL skills
-- Practising database design and backend development
-- Learning secure coding and application security
-- Building and improving practical software projects
+- 🔐 Studying for **CompTIA Security+** and practising secure coding
+- 🚚 Maintaining and improving Click Truckify
+- 🛠️ Publishing more of my own projects here, with readable code
+- 🤖 Exploring practical uses of AI in business software
 
 ## Let's Connect
 
-I'm open to internships, junior development opportunities and collaborations where I can contribute and keep learning.
+I'm open to **internships, junior developer roles** and **freelance web projects**.
+
+- 🌐 [keystoniq.com](https://keystoniq.com)
+- 💼 LinkedIn: see the link on my profile
