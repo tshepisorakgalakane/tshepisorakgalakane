@@ -1,6 +1,6 @@
 # Hi, I'm Vincent 👋
 
-### IT Student · Web Developer · Founder of Keystoniq Studio
+### IT Student · Web Developer
 
 I'm studying for a Diploma in Information Technology at **Vaal University of Technology** and building real web applications for real businesses. I focus on backend development: PHP and MySQL systems that handle accounts, payments and day-to-day business workflows.
 
@@ -31,9 +31,9 @@ Worked on a live online store for a streetwear brand, including customer account
 A group project. I wrote and ran the SQL scripts for table creation, sample data and reporting queries.
 
 ### 💼 [Keystoniq Studio](https://keystoniq.com)
-**Independent web development**
+**Personal portfolio**
 
-My studio, where I build websites and practical digital tools for small businesses.
+My portfolio, showcasing my development work, projects and growing experience in software development.
 
 ## Technologies & Tools
 
